@@ -1,0 +1,2621 @@
+[
+  {
+    "id": 1,
+    "type": "interest",
+    "question": "What project would you be most excited to work on?",
+    "answers": [
+      {
+        "text": "Build an intelligent virtual assistant",
+        "scores": {
+          "Artificial Intelligence": 5,
+          "Computer Science": 4,
+          "Data Science": 3
+        }
+      },
+      {
+        "text": "Develop a new medical treatment",
+        "scores": {
+          "Medicine": 5,
+          "Biology": 4,
+          "Chemistry": 3
+        }
+      },
+      {
+        "text": "Launch your own company",
+        "scores": {
+          "Business Administration": 5,
+          "Marketing": 4,
+          "Entrepreneurship": 4
+        }
+      },
+      {
+        "text": "Create a documentary",
+        "scores": {
+          "Journalism": 5,
+          "History": 3,
+          "Literature": 3
+        }
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "type": "interest",
+    "question": "Which challenge sounds most interesting?",
+    "answers": [
+      {
+        "text": "Protecting systems from cyber attacks",
+        "scores": {
+          "Cybersecurity": 5,
+          "Computer Science": 3
+        }
+      },
+      {
+        "text": "Helping patients recover",
+        "scores": {
+          "Nursing": 5,
+          "Physiotherapy": 4,
+          "Medicine": 3
+        }
+      },
+      {
+        "text": "Designing sustainable farms",
+        "scores": {
+          "Agronomy": 5,
+          "Agroindustry": 4,
+          "Environmental Engineering": 3
+        }
+      },
+      {
+        "text": "Composing original music",
+        "scores": {
+          "Music": 5,
+          "Graphic Design": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "type": "interest",
+    "question": "Which school subject would you gladly study for hours?",
+    "answers": [
+      {
+        "text": "Mathematics",
+        "scores": {
+          "Mathematics": 5,
+          "Physics": 4,
+          "Data Science": 4
+        }
+      },
+      {
+        "text": "Biology",
+        "scores": {
+          "Biology": 5,
+          "Medicine": 4,
+          "Veterinary Medicine": 4
+        }
+      },
+      {
+        "text": "History",
+        "scores": {
+          "History": 5,
+          "Political Science": 4,
+          "International Relations": 3
+        }
+      },
+      {
+        "text": "Art",
+        "scores": {
+          "Graphic Design": 5,
+          "Industrial Design": 4
+        }
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "type": "interest",
+    "question": "What type of workplace attracts you the most?",
+    "answers": [
+      {
+        "text": "Technology company",
+        "scores": {
+          "Software Engineering": 5,
+          "Cloud Engineering": 4,
+          "Computer Science": 4
+        }
+      },
+      {
+        "text": "Hospital",
+        "scores": {
+          "Medicine": 5,
+          "Nursing": 4,
+          "Dentistry": 4
+        }
+      },
+      {
+        "text": "Government institution",
+        "scores": {
+          "Law": 5,
+          "Political Science": 4,
+          "International Relations": 4
+        }
+      },
+      {
+        "text": "Creative studio",
+        "scores": {
+          "Graphic Design": 5,
+          "Industrial Design": 4,
+          "UX/UI Design": 4
+        }
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "type": "interest",
+    "question": "Which accomplishment would make you most proud?",
+    "answers": [
+      {
+        "text": "Creating a revolutionary app",
+        "scores": {
+          "Software Engineering": 5,
+          "Computer Science": 4,
+          "Game Development": 3
+        }
+      },
+      {
+        "text": "Saving a person's life",
+        "scores": {
+          "Medicine": 5,
+          "Nursing": 4
+        }
+      },
+      {
+        "text": "Winning an important legal case",
+        "scores": {
+          "Law": 5,
+          "Political Science": 3
+        }
+      },
+      {
+        "text": "Designing an iconic brand",
+        "scores": {
+          "Marketing": 5,
+          "Graphic Design": 4
+        }
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "type": "interest",
+    "question": "What would you rather research?",
+    "answers": [
+      {
+        "text": "Machine learning systems",
+        "scores": {
+          "Artificial Intelligence": 5,
+          "Data Science": 4
+        }
+      },
+      {
+        "text": "Human behavior",
+        "scores": {
+          "Psychology": 5,
+          "Education": 3
+        }
+      },
+      {
+        "text": "Economic trends",
+        "scores": {
+          "Economics": 5,
+          "Finance": 4,
+          "Accounting": 3
+        }
+      },
+      {
+        "text": "The universe",
+        "scores": {
+          "Astronomy": 5,
+          "Physics": 4
+        }
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "type": "interest",
+    "question": "What kind of problem do you enjoy solving?",
+    "answers": [
+      {
+        "text": "Technical problems",
+        "scores": {
+          "Computer Science": 5,
+          "Software Engineering": 4
+        }
+      },
+      {
+        "text": "Health problems",
+        "scores": {
+          "Medicine": 5,
+          "Physiotherapy": 4
+        }
+      },
+      {
+        "text": "Social problems",
+        "scores": {
+          "Political Science": 5,
+          "Education": 4
+        }
+      },
+      {
+        "text": "Environmental problems",
+        "scores": {
+          "Environmental Engineering": 5,
+          "Agronomy": 3
+        }
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "type": "interest",
+    "question": "Which project would you enjoy the most?",
+    "answers": [
+    {
+      "text": "Designing a video game",
+      "scores": {
+        "Game Development": 5,
+        "Computer Science": 3,
+        "Graphic Design": 2
+      }
+    },
+    {
+      "text": "Creating a dental health program",
+      "scores": {
+        "Dentistry": 5,
+        "Medicine": 3
+      }
+    },
+    {
+      "text": "Managing a company's finances",
+      "scores": {
+        "Accounting": 5,
+        "Finance": 4
+      }
+    },
+    {
+      "text": "Studying animal health",
+      "scores": {
+        "Veterinary Medicine": 5,
+        "Biology": 3
+      }
+    }
+  ]
+},
+{
+  "id": 9,
+  "type": "interest",
+  "question": "What sounds most exciting?",
+  "answers": [
+    {
+      "text": "Designing user experiences for apps",
+      "scores": {
+        "UX/UI Design": 5,
+        "Graphic Design": 4
+      }
+    },
+    {
+      "text": "Investigating chemical reactions",
+      "scores": {
+        "Chemistry": 5,
+        "Biology": 3
+      }
+    },
+    {
+      "text": "Reporting important news",
+      "scores": {
+        "Journalism": 5,
+        "Political Science": 2
+      }
+    },
+    {
+      "text": "Building cloud infrastructure",
+      "scores": {
+        "Cloud Engineering": 5,
+        "Computer Science": 3
+      }
+    }
+  ]
+},
+{
+  "id": 10,
+  "type": "interest",
+  "question": "Which club would you join first?",
+  "answers": [
+    {
+      "text": "Robotics Club",
+      "scores": {
+        "Artificial Intelligence": 4,
+        "Software Engineering": 4,
+        "Computer Science": 4
+      }
+    },
+    {
+      "text": "Debate Club",
+      "scores": {
+        "Law": 5,
+        "Political Science": 4
+      }
+    },
+    {
+      "text": "Business Club",
+      "scores": {
+        "Business Administration": 5,
+        "Marketing": 3
+      }
+    },
+    {
+      "text": "Environmental Club",
+      "scores": {
+        "Environmental Engineering": 5,
+        "Agronomy": 3
+      }
+    }
+  ]
+},
+{
+  "id": 11,
+  "type": "interest",
+  "question": "Which achievement sounds most rewarding?",
+  "answers": [
+    {
+      "text": "Publishing scientific research",
+      "scores": {
+        "Physics": 5,
+        "Chemistry": 4,
+        "Astronomy": 3
+      }
+    },
+    {
+      "text": "Opening your own clinic",
+      "scores": {
+        "Medicine": 5,
+        "Dentistry": 4
+      }
+    },
+    {
+      "text": "Creating a successful startup",
+      "scores": {
+        "Business Administration": 4,
+        "Marketing": 3,
+        "Finance": 3
+      }
+    },
+    {
+      "text": "Writing a bestselling book",
+      "scores": {
+        "Literature": 5,
+        "Journalism": 3
+      }
+    }
+  ]
+},
+{
+  "id": 12,
+  "type": "interest",
+  "question": "What kind of future would you like to shape?",
+  "answers": [
+    {
+      "text": "The future of technology",
+      "scores": {
+        "Artificial Intelligence": 5,
+        "Data Science": 4
+      }
+    },
+    {
+      "text": "The future of healthcare",
+      "scores": {
+        "Medicine": 5,
+        "Nursing": 4
+      }
+    },
+    {
+      "text": "The future of education",
+      "scores": {
+        "Education": 5,
+        "Psychology": 3
+      }
+    },
+    {
+      "text": "The future of agriculture",
+      "scores": {
+        "Agronomy": 5,
+        "Agroindustry": 4
+      }
+    }
+  ]
+},
+{
+  "id": 13,
+  "type": "interest",
+  "question": "What would you rather analyze?",
+  "answers": [
+    {
+      "text": "Large datasets",
+      "scores": {
+        "Data Science": 5,
+        "Artificial Intelligence": 3
+      }
+    },
+    {
+      "text": "Human emotions",
+      "scores": {
+        "Psychology": 5,
+        "Education": 2
+      }
+    },
+    {
+      "text": "Economic indicators",
+      "scores": {
+        "Economics": 5,
+        "Finance": 4
+      }
+    },
+    {
+      "text": "Historical events",
+      "scores": {
+        "History": 5,
+        "Political Science": 3
+      }
+    }
+  ]
+},
+{
+  "id": 14,
+  "type": "interest",
+  "question": "Which task sounds most enjoyable?",
+  "answers": [
+    {
+      "text": "Developing software",
+      "scores": {
+        "Software Engineering": 5,
+        "Computer Science": 4
+      }
+    },
+    {
+      "text": "Designing products",
+      "scores": {
+        "Industrial Design": 5,
+        "Graphic Design": 3
+      }
+    },
+    {
+      "text": "Helping students learn",
+      "scores": {
+        "Education": 5,
+        "Psychology": 3
+      }
+    },
+    {
+      "text": "Managing investments",
+      "scores": {
+        "Finance": 5,
+        "Accounting": 3
+      }
+    }
+  ]
+},
+{
+  "id": 15,
+  "type": "interest",
+  "question": "Which documentary would you watch first?",
+  "answers": [
+    {
+      "text": "Black holes and galaxies",
+      "scores": {
+        "Astronomy": 5,
+        "Physics": 4
+      }
+    },
+    {
+      "text": "Animal conservation",
+      "scores": {
+        "Veterinary Medicine": 4,
+        "Biology": 4,
+        "Environmental Engineering": 3
+      }
+    },
+    {
+      "text": "International diplomacy",
+      "scores": {
+        "International Relations": 5,
+        "Political Science": 3
+      }
+    },
+    {
+      "text": "Global markets",
+      "scores": {
+        "Economics": 5,
+        "Finance": 3
+      }
+    }
+  ]
+},
+{
+  "id": 16,
+  "type": "interest",
+  "question": "What motivates you most?",
+  "answers": [
+    {
+      "text": "Innovation",
+      "scores": {
+        "Artificial Intelligence": 4,
+        "Software Engineering": 4
+      }
+    },
+    {
+      "text": "Helping people",
+      "scores": {
+        "Medicine": 4,
+        "Nursing": 4,
+        "Education": 3
+      }
+    },
+    {
+      "text": "Creativity",
+      "scores": {
+        "Graphic Design": 4,
+        "Music": 4,
+        "Literature": 3
+      }
+    },
+    {
+      "text": "Leadership",
+      "scores": {
+        "Business Administration": 4,
+        "Law": 4
+      }
+    }
+  ]
+},
+{
+  "id": 17,
+  "type": "interest",
+  "question": "Which area would you like to master?",
+  "answers": [
+    {
+      "text": "Machine Learning",
+      "scores": {
+        "Artificial Intelligence": 5,
+        "Data Science": 4
+      }
+    },
+    {
+      "text": "Human Anatomy",
+      "scores": {
+        "Medicine": 5,
+        "Physiotherapy": 4
+      }
+    },
+    {
+      "text": "Corporate Strategy",
+      "scores": {
+        "Business Administration": 5,
+        "Marketing": 3
+      }
+    },
+    {
+      "text": "Creative Storytelling",
+      "scores": {
+        "Literature": 5,
+        "Journalism": 3
+      }
+    }
+  ]
+},
+{
+  "id": 18,
+  "type": "interest",
+  "question": "What type of impact would you like to make?",
+  "answers": [
+    {
+      "text": "Advance technology",
+      "scores": {
+        "Computer Science": 5,
+        "Cloud Engineering": 4
+      }
+    },
+    {
+      "text": "Improve public health",
+      "scores": {
+        "Medicine": 5,
+        "Nursing": 4
+      }
+    },
+    {
+      "text": "Protect the environment",
+      "scores": {
+        "Environmental Engineering": 5,
+        "Agronomy": 3
+      }
+    },
+    {
+      "text": "Influence public policy",
+      "scores": {
+        "Political Science": 5,
+        "Law": 3
+      }
+    }
+  ]
+},
+{
+  "id": 19,
+  "type": "interest",
+  "question": "What would you rather create?",
+  "answers": [
+    {
+      "text": "An AI application",
+      "scores": {
+        "Artificial Intelligence": 5,
+        "Software Engineering": 3
+      }
+    },
+    {
+      "text": "A rehabilitation program",
+      "scores": {
+        "Physiotherapy": 5,
+        "Medicine": 3
+      }
+    },
+    {
+      "text": "A global business",
+      "scores": {
+        "Business Administration": 4,
+        "International Relations": 4
+      }
+    },
+    {
+      "text": "A music album",
+      "scores": {
+        "Music": 5,
+        "Literature": 2
+      }
+    }
+  ]
+},
+{
+  "id": 20,
+  "type": "interest",
+  "question": "Which career field attracts you the most?",
+  "answers": [
+    {
+      "text": "Technology and innovation",
+      "scores": {
+        "Artificial Intelligence": 4,
+        "Computer Science": 4,
+        "Software Engineering": 4
+      }
+    },
+    {
+      "text": "Healthcare and wellbeing",
+      "scores": {
+        "Medicine": 4,
+        "Nursing": 4,
+        "Psychology": 4
+      }
+    },
+    {
+      "text": "Business and leadership",
+      "scores": {
+        "Business Administration": 4,
+        "Marketing": 4,
+        "Finance": 4
+      }
+    },
+    {
+      "text": "Arts and creativity",
+      "scores": {
+        "Graphic Design": 4,
+        "Music": 4,
+        "Literature": 4
+      }
+    }
+  ]
+},
+{
+  "id": 21,
+  "type": "interest",
+  "question": "What sounds like the most exciting challenge?",
+  "answers": [
+    {
+      "text": "Creating a startup from scratch",
+      "scores": {
+        "Entrepreneurship": 5,
+        "Business Administration": 4,
+        "Marketing": 3
+      }
+    },
+    {
+      "text": "Building intelligent robots",
+      "scores": {
+        "Artificial Intelligence": 5,
+        "Software Engineering": 4
+      }
+    },
+    {
+      "text": "Discovering a medical breakthrough",
+      "scores": {
+        "Medicine": 5,
+        "Biology": 4
+      }
+    },
+    {
+      "text": "Protecting natural ecosystems",
+      "scores": {
+        "Environmental Engineering": 5,
+        "Agronomy": 3
+      }
+    }
+  ]
+},
+{
+  "id": 22,
+  "type": "interest",
+  "question": "Which type of article would you read first?",
+  "answers": [
+    {
+      "text": "The future of AI",
+      "scores": {
+        "Artificial Intelligence": 5,
+        "Data Science": 4
+      }
+    },
+    {
+      "text": "Global economic trends",
+      "scores": {
+        "Economics": 5,
+        "Finance": 4
+      }
+    },
+    {
+      "text": "New discoveries in medicine",
+      "scores": {
+        "Medicine": 5,
+        "Chemistry": 3
+      }
+    },
+    {
+      "text": "Ancient civilizations",
+      "scores": {
+        "History": 5,
+        "Literature": 2
+      }
+    }
+  ]
+},
+{
+  "id": 23,
+  "type": "interest",
+  "question": "What would you enjoy doing every day?",
+  "answers": [
+    {
+      "text": "Coding and solving problems",
+      "scores": {
+        "Computer Science": 5,
+        "Software Engineering": 4
+      }
+    },
+    {
+      "text": "Helping people feel better",
+      "scores": {
+        "Nursing": 5,
+        "Medicine": 4
+      }
+    },
+    {
+      "text": "Negotiating important deals",
+      "scores": {
+        "Business Administration": 4,
+        "International Relations": 4
+      }
+    },
+    {
+      "text": "Designing creative solutions",
+      "scores": {
+        "Graphic Design": 5,
+        "Industrial Design": 4
+      }
+    }
+  ]
+},
+{
+  "id": 24,
+  "type": "interest",
+  "question": "Which documentary would you binge-watch?",
+  "answers": [
+    {
+      "text": "Space exploration",
+      "scores": {
+        "Astronomy": 5,
+        "Physics": 4
+      }
+    },
+    {
+      "text": "Criminal investigations",
+      "scores": {
+        "Law": 5,
+        "Psychology": 3
+      }
+    },
+    {
+      "text": "Business empires",
+      "scores": {
+        "Entrepreneurship": 5,
+        "Business Administration": 4
+      }
+    },
+    {
+      "text": "Wildlife and ecosystems",
+      "scores": {
+        "Biology": 5,
+        "Veterinary Medicine": 4
+      }
+    }
+  ]
+},
+{
+  "id": 25,
+  "type": "interest",
+  "question": "What kind of success appeals most to you?",
+  "answers": [
+    {
+      "text": "Inventing something revolutionary",
+      "scores": {
+        "Artificial Intelligence": 4,
+        "Engineering": 4,
+        "Computer Science": 4
+      }
+    },
+    {
+      "text": "Improving thousands of lives",
+      "scores": {
+        "Medicine": 4,
+        "Education": 4
+      }
+    },
+    {
+      "text": "Building a global company",
+      "scores": {
+        "Entrepreneurship": 5,
+        "Marketing": 3
+      }
+    },
+    {
+      "text": "Creating timeless art",
+      "scores": {
+        "Music": 5,
+        "Literature": 4
+      }
+    }
+  ]
+},
+{
+  "id": 26,
+  "type": "interest",
+  "question": "What would be your ideal university project?",
+  "answers": [
+    {
+      "text": "Train an AI model",
+      "scores": {
+        "Artificial Intelligence": 5,
+        "Data Science": 4
+      }
+    },
+    {
+      "text": "Develop a healthcare solution",
+      "scores": {
+        "Medicine": 4,
+        "Nursing": 4
+      }
+    },
+    {
+      "text": "Launch a startup prototype",
+      "scores": {
+        "Entrepreneurship": 5,
+        "Business Administration": 4
+      }
+    },
+    {
+      "text": "Produce a documentary",
+      "scores": {
+        "Journalism": 5,
+        "History": 3
+      }
+    }
+  ]
+},
+{
+  "id": 27,
+  "type": "interest",
+  "question": "Which skill would you love to master?",
+  "answers": [
+    {
+      "text": "Programming",
+      "scores": {
+        "Software Engineering": 5,
+        "Computer Science": 4
+      }
+    },
+    {
+      "text": "Public speaking",
+      "scores": {
+        "Law": 4,
+        "Political Science": 4
+      }
+    },
+    {
+      "text": "Leadership",
+      "scores": {
+        "Entrepreneurship": 5,
+        "Business Administration": 4
+      }
+    },
+    {
+      "text": "Creative design",
+      "scores": {
+        "Graphic Design": 5,
+        "UX/UI Design": 4
+      }
+    }
+  ]
+},
+{
+  "id": 28,
+  "type": "interest",
+  "question": "What kind of impact do you want?",
+  "answers": [
+    {
+      "text": "Technological impact",
+      "scores": {
+        "Artificial Intelligence": 5,
+        "Cloud Engineering": 4
+      }
+    },
+    {
+      "text": "Medical impact",
+      "scores": {
+        "Medicine": 5,
+        "Physiotherapy": 4
+      }
+    },
+    {
+      "text": "Economic impact",
+      "scores": {
+        "Economics": 5,
+        "Finance": 4
+      }
+    },
+    {
+      "text": "Cultural impact",
+      "scores": {
+        "Music": 4,
+        "Literature": 4
+      }
+    }
+  ]
+},
+{
+  "id": 29,
+  "type": "interest",
+  "question": "Which future sounds best?",
+  "answers": [
+    {
+      "text": "Leading an AI company",
+      "scores": {
+        "Artificial Intelligence": 5,
+        "Entrepreneurship": 4
+      }
+    },
+    {
+      "text": "Running a hospital",
+      "scores": {
+        "Medicine": 5,
+        "Nursing": 3
+      }
+    },
+    {
+      "text": "Managing investments",
+      "scores": {
+        "Finance": 5,
+        "Accounting": 3
+      }
+    },
+    {
+      "text": "Publishing books",
+      "scores": {
+        "Literature": 5,
+        "Journalism": 3
+      }
+    }
+  ]
+},
+{
+  "id": 30,
+  "type": "interest",
+  "question": "Which subject fascinates you most?",
+  "answers": [
+    {
+      "text": "Algorithms",
+      "scores": {
+        "Computer Science": 5,
+        "Artificial Intelligence": 4
+      }
+    },
+    {
+      "text": "Human anatomy",
+      "scores": {
+        "Medicine": 5,
+        "Physiotherapy": 4
+      }
+    },
+    {
+      "text": "International politics",
+      "scores": {
+        "International Relations": 5,
+        "Political Science": 4
+      }
+    },
+    {
+      "text": "Marketing psychology",
+      "scores": {
+        "Marketing": 5,
+        "Entrepreneurship": 3
+      }
+    }
+  ]
+},
+{
+  "id": 31,
+  "type": "interest",
+  "question": "What would you rather build?",
+  "answers": [
+    {
+      "text": "A new software platform",
+      "scores": {
+        "Software Engineering": 5,
+        "Cloud Engineering": 4
+      }
+    },
+    {
+      "text": "A medical clinic",
+      "scores": {
+        "Medicine": 5,
+        "Business Administration": 2
+      }
+    },
+    {
+      "text": "A multinational company",
+      "scores": {
+        "Entrepreneurship": 5,
+        "Finance": 3
+      }
+    },
+    {
+      "text": "A design studio",
+      "scores": {
+        "Graphic Design": 5,
+        "Industrial Design": 4
+      }
+    }
+  ]
+},
+{
+  "id": 32,
+  "type": "interest",
+  "question": "What sounds more fun?",
+  "answers": [
+    {
+      "text": "Training neural networks",
+      "scores": {
+        "Artificial Intelligence": 5,
+        "Data Science": 4
+      }
+    },
+    {
+      "text": "Working with animals",
+      "scores": {
+        "Veterinary Medicine": 5,
+        "Biology": 3
+      }
+    },
+    {
+      "text": "Launching products",
+      "scores": {
+        "Marketing": 5,
+        "Entrepreneurship": 4
+      }
+    },
+    {
+      "text": "Writing articles",
+      "scores": {
+        "Journalism": 5,
+        "Literature": 3
+      }
+    }
+  ]
+},
+{
+  "id": 33,
+  "type": "interest",
+  "question": "What environment do you prefer?",
+  "answers": [
+    {
+      "text": "Technology lab",
+      "scores": {
+        "Artificial Intelligence": 4,
+        "Computer Science": 4
+      }
+    },
+    {
+      "text": "Research hospital",
+      "scores": {
+        "Medicine": 4,
+        "Biology": 4
+      }
+    },
+    {
+      "text": "Corporate office",
+      "scores": {
+        "Finance": 4,
+        "Accounting": 4
+      }
+    },
+    {
+      "text": "Creative agency",
+      "scores": {
+        "Graphic Design": 4,
+        "Marketing": 4
+      }
+    }
+  ]
+},
+{
+  "id": 34,
+  "type": "interest",
+  "question": "What would you enjoy studying abroad?",
+  "answers": [
+    {
+      "text": "Artificial Intelligence",
+      "scores": {
+        "Artificial Intelligence": 5
+      }
+    },
+    {
+      "text": "Medicine",
+      "scores": {
+        "Medicine": 5
+      }
+    },
+    {
+      "text": "International Business",
+      "scores": {
+        "Entrepreneurship": 4,
+        "Business Administration": 4
+      }
+    },
+    {
+      "text": "Design",
+      "scores": {
+        "Industrial Design": 5,
+        "Graphic Design": 4
+      }
+    }
+  ]
+},
+{
+  "id": 35,
+  "type": "interest",
+  "question": "What would your dream achievement be?",
+  "answers": [
+    {
+      "text": "Create a world-changing AI",
+      "scores": {
+        "Artificial Intelligence": 5,
+        "Computer Science": 4
+      }
+    },
+    {
+      "text": "Cure a disease",
+      "scores": {
+        "Medicine": 5,
+        "Biology": 4
+      }
+    },
+    {
+      "text": "Build a billion-dollar company",
+      "scores": {
+        "Entrepreneurship": 5,
+        "Finance": 3
+      }
+    },
+    {
+      "text": "Create a cultural masterpiece",
+      "scores": {
+        "Music": 5,
+        "Literature": 4
+      }
+    }
+  ]
+},
+{
+  "id": 36,
+  "type": "interest",
+  "question": "Which project would you choose?",
+  "answers": [
+    {
+      "text": "Design a mobile app",
+      "scores": {
+        "UX/UI Design": 5,
+        "Graphic Design": 4
+      }
+    },
+    {
+      "text": "Develop cloud infrastructure",
+      "scores": {
+        "Cloud Computing": 5,
+        "Software Engineering": 3
+      }
+    },
+    {
+      "text": "Improve crop production",
+      "scores": {
+        "Agronomy": 5,
+        "Agroindustry": 4
+      }
+    },
+    {
+      "text": "Write investigative reports",
+      "scores": {
+        "Journalism": 5
+      }
+    }
+  ]
+},
+{
+  "id": 37,
+  "type": "interest",
+  "question": "What sounds most rewarding?",
+  "answers": [
+    {
+      "text": "Improving user experiences",
+      "scores": {
+        "UX/UI Design": 5,
+        "Industrial Design": 3
+      }
+    },
+    {
+      "text": "Protecting the environment",
+      "scores": {
+        "Environmental Engineering": 5
+      }
+    },
+    {
+      "text": "Helping animals recover",
+      "scores": {
+        "Veterinary Medicine": 5
+      }
+    },
+    {
+      "text": "Managing company finances",
+      "scores": {
+        "Accounting": 5,
+        "Finance": 3
+      }
+    }
+  ]
+},
+{
+  "id": 38,
+  "type": "interest",
+  "question": "Which workplace attracts you most?",
+  "answers": [
+    {
+      "text": "Design studio",
+      "scores": {
+        "Industrial Design": 5,
+        "Graphic Design": 4
+      }
+    },
+    {
+      "text": "Cloud operations center",
+      "scores": {
+        "Cloud Computing": 5
+      }
+    },
+    {
+      "text": "Veterinary clinic",
+      "scores": {
+        "Veterinary Medicine": 5
+      }
+    },
+    {
+      "text": "Newsroom",
+      "scores": {
+        "Journalism": 5
+      }
+    }
+  ]
+},
+{
+  "id": 39,
+  "type": "interest",
+  "question": "What would you rather improve?",
+  "answers": [
+    {
+      "text": "Digital experiences",
+      "scores": {
+        "UX/UI Design": 5
+      }
+    },
+    {
+      "text": "Agricultural systems",
+      "scores": {
+        "Agronomy": 5,
+        "Agroindustry": 4
+      }
+    },
+    {
+      "text": "Environmental sustainability",
+      "scores": {
+        "Environmental Engineering": 5
+      }
+    },
+    {
+      "text": "Financial transparency",
+      "scores": {
+        "Accounting": 5
+      }
+    }
+  ]
+},
+{
+  "id": 40,
+  "type": "interest",
+  "question": "Which topic sounds most interesting?",
+  "answers": [
+    {
+      "text": "User behavior",
+      "scores": {
+        "UX/UI Design": 5,
+        "Psychology": 2
+      }
+    },
+    {
+      "text": "Cloud security",
+      "scores": {
+        "Cloud Computing": 5,
+        "Cybersecurity": 4
+      }
+    },
+    {
+      "text": "Animal health",
+      "scores": {
+        "Veterinary Medicine": 5
+      }
+    },
+    {
+      "text": "Economic records",
+      "scores": {
+        "Accounting": 5
+      }
+    }
+  ]
+},
+{
+  "id": 41,
+  "type": "interest",
+  "question": "What kind of challenge motivates you?",
+  "answers": [
+    {
+      "text": "Making technology easier to use",
+      "scores": {
+        "UX/UI Design": 5
+      }
+    },
+    {
+      "text": "Managing global servers",
+      "scores": {
+        "Cloud Computing": 5
+      }
+    },
+    {
+      "text": "Increasing food production",
+      "scores": {
+        "Agroindustry": 5,
+        "Agronomy": 4
+      }
+    },
+    {
+      "text": "Investigating hidden truths",
+      "scores": {
+        "Journalism": 5
+      }
+    }
+  ]
+},
+{
+  "id": 42,
+  "type": "interest",
+  "question": "What would you enjoy researching?",
+  "answers": [
+    {
+      "text": "Consumer experiences",
+      "scores": {
+        "UX/UI Design": 5
+      }
+    },
+    {
+      "text": "Climate solutions",
+      "scores": {
+        "Environmental Engineering": 5
+      }
+    },
+    {
+      "text": "Animal diseases",
+      "scores": {
+        "Veterinary Medicine": 5
+      }
+    },
+    {
+      "text": "Corporate audits",
+      "scores": {
+        "Accounting": 5
+      }
+    }
+  ]
+},
+{
+  "id": 43,
+  "type": "interest",
+  "question": "Which future career sounds best?",
+  "answers": [
+    {
+      "text": "Product Designer",
+      "scores": {
+        "Industrial Design": 5,
+        "UX/UI Design": 4
+      }
+    },
+    {
+      "text": "Cloud Architect",
+      "scores": {
+        "Cloud Computing": 5
+      }
+    },
+    {
+      "text": "Agribusiness Manager",
+      "scores": {
+        "Agroindustry": 5
+      }
+    },
+    {
+      "text": "Investigative Journalist",
+      "scores": {
+        "Journalism": 5
+      }
+    }
+  ]
+},
+{
+  "id": 44,
+  "type": "interest",
+  "question": "Which mission would inspire you?",
+  "answers": [
+    {
+      "text": "Design products people love",
+      "scores": {
+        "Industrial Design": 5
+      }
+    },
+    {
+      "text": "Reduce environmental damage",
+      "scores": {
+        "Environmental Engineering": 5
+      }
+    },
+    {
+      "text": "Improve animal welfare",
+      "scores": {
+        "Veterinary Medicine": 5
+      }
+    },
+    {
+      "text": "Guarantee financial accuracy",
+      "scores": {
+        "Accounting": 5
+      }
+    }
+  ]
+},
+{
+  "id": 45,
+  "type": "interest",
+  "question": "What sounds most exciting?",
+  "answers": [
+    {
+      "text": "Designing digital interfaces",
+      "scores": {
+        "UX/UI Design": 5
+      }
+    },
+    {
+      "text": "Building global cloud systems",
+      "scores": {
+        "Cloud Computing": 5
+      }
+    },
+    {
+      "text": "Managing agricultural innovation",
+      "scores": {
+        "Agroindustry": 5
+      }
+    },
+    {
+      "text": "Breaking major news stories",
+      "scores": {
+        "Journalism": 5
+      }
+    }
+  ]
+},
+{
+  "id": 46,
+  "type": "interest",
+  "question": "What would you enjoy creating?",
+  "answers": [
+    {
+      "text": "A beautiful app",
+      "scores": {
+        "UX/UI Design": 5
+      }
+    },
+    {
+      "text": "A sustainable city solution",
+      "scores": {
+        "Environmental Engineering": 5
+      }
+    },
+    {
+      "text": "A veterinary health program",
+      "scores": {
+        "Veterinary Medicine": 5
+      }
+    },
+    {
+      "text": "An accounting system",
+      "scores": {
+        "Accounting": 5
+      }
+    }
+  ]
+},
+{
+  "id": 47,
+  "type": "interest",
+  "question": "What do you value most?",
+  "answers": [
+    {
+      "text": "Creativity",
+      "scores": {
+        "Industrial Design": 5,
+        "Graphic Design": 4
+      }
+    },
+    {
+      "text": "Efficiency",
+      "scores": {
+        "Cloud Computing": 5
+      }
+    },
+    {
+      "text": "Sustainability",
+      "scores": {
+        "Environmental Engineering": 5,
+        "Agronomy": 4
+      }
+    },
+    {
+      "text": "Accuracy",
+      "scores": {
+        "Accounting": 5
+      }
+    }
+  ]
+},
+{
+  "id": 48,
+  "type": "interest",
+  "question": "Which achievement sounds most impressive?",
+  "answers": [
+    {
+      "text": "Designing a world-class product",
+      "scores": {
+        "Industrial Design": 5
+      }
+    },
+    {
+      "text": "Running cloud systems for millions",
+      "scores": {
+        "Cloud Computing": 5
+      }
+    },
+    {
+      "text": "Transforming agriculture",
+      "scores": {
+        "Agronomy": 5,
+        "Agroindustry": 4
+      }
+    },
+    {
+      "text": "Winning a journalism award",
+      "scores": {
+        "Journalism": 5
+      }
+    }
+  ]
+},
+{
+  "id": 49,
+  "type": "interest",
+  "question": "What would you enjoy learning first?",
+  "answers": [
+    {
+      "text": "Design Thinking",
+      "scores": {
+        "UX/UI Design": 5
+      }
+    },
+    {
+      "text": "Cloud Architecture",
+      "scores": {
+        "Cloud Computing": 5
+      }
+    },
+    {
+      "text": "Agricultural Innovation",
+      "scores": {
+        "Agroindustry": 5
+      }
+    },
+    {
+      "text": "News Reporting",
+      "scores": {
+        "Journalism": 5
+      }
+    }
+  ]
+},
+{
+  "id": 50,
+  "type": "interest",
+  "question": "What legacy would you like to leave?",
+  "answers": [
+    {
+      "text": "Design products used worldwide",
+      "scores": {
+        "Industrial Design": 5
+      }
+    },
+    {
+      "text": "Build critical internet infrastructure",
+      "scores": {
+        "Cloud Computing": 5
+      }
+    },
+    {
+      "text": "Improve global food systems",
+      "scores": {
+        "Agronomy": 5,
+        "Agroindustry": 4
+      }
+    },
+    {
+      "text": "Inform and educate society",
+      "scores": {
+        "Journalism": 5
+      }
+    }
+  ]
+},
+{
+  "id": 51,
+  "type": "interest",
+  "question": "Which task sounds more enjoyable?",
+  "answers": [
+    {
+      "text": "Building a new app",
+      "scores": {
+        "Software Engineering": 5,
+        "Computer Science": 4
+      }
+    },
+    {
+      "text": "Analyzing large datasets",
+      "scores": {
+        "Data Science": 5,
+        "Statistics": 4
+      }
+    },
+    {
+      "text": "Helping patients recover",
+      "scores": {
+        "Medicine": 5,
+        "Nursing": 4
+      }
+    },
+    {
+      "text": "Leading a company",
+      "scores": {
+        "Entrepreneurship": 5,
+        "Business Administration": 4
+      }
+    }
+  ]
+},
+{
+  "id": 52,
+  "type": "interest",
+  "question": "Would you rather...",
+  "answers": [
+    {
+      "text": "Create something new",
+      "scores": {
+        "Entrepreneurship": 4,
+        "Graphic Design": 4,
+        "Industrial Design": 4
+      }
+    },
+    {
+      "text": "Improve something existing",
+      "scores": {
+        "Engineering": 4,
+        "Accounting": 4
+      }
+    },
+    {
+      "text": "Research how it works",
+      "scores": {
+        "Physics": 5,
+        "Biology": 5
+      }
+    },
+    {
+      "text": "Teach others about it",
+      "scores": {
+        "Education": 5,
+        "Psychology": 3
+      }
+    }
+  ]
+},
+{
+  "id": 53,
+  "type": "interest",
+  "question": "What motivates you most?",
+  "answers": [
+    {
+      "text": "Solving difficult problems",
+      "scores": {
+        "Computer Science": 5,
+        "Artificial Intelligence": 5
+      }
+    },
+    {
+      "text": "Helping people directly",
+      "scores": {
+        "Medicine": 5,
+        "Psychology": 4
+      }
+    },
+    {
+      "text": "Building businesses",
+      "scores": {
+        "Entrepreneurship": 5,
+        "Marketing": 4
+      }
+    },
+    {
+      "text": "Creating beautiful things",
+      "scores": {
+        "Graphic Design": 5,
+        "Music": 4
+      }
+    }
+  ]
+},
+{
+  "id": 54,
+  "type": "interest",
+  "question": "Which environment fits you best?",
+  "answers": [
+    {
+      "text": "Laboratory",
+      "scores": {
+        "Biology": 5,
+        "Chemistry": 5
+      }
+    },
+    {
+      "text": "Office",
+      "scores": {
+        "Accounting": 5,
+        "Finance": 4
+      }
+    },
+    {
+      "text": "Hospital",
+      "scores": {
+        "Medicine": 5,
+        "Nursing": 5
+      }
+    },
+    {
+      "text": "Startup",
+      "scores": {
+        "Entrepreneurship": 5
+      }
+    }
+  ]
+},
+{
+  "id": 55,
+  "type": "interest",
+  "question": "Which challenge sounds more exciting?",
+  "answers": [
+    {
+      "text": "Teaching a robot to think",
+      "scores": {
+        "Artificial Intelligence": 5
+      }
+    },
+    {
+      "text": "Treating a rare disease",
+      "scores": {
+        "Medicine": 5
+      }
+    },
+    {
+      "text": "Growing a company globally",
+      "scores": {
+        "Entrepreneurship": 5
+      }
+    },
+    {
+      "text": "Designing a famous product",
+      "scores": {
+        "Industrial Design": 5
+      }
+    }
+  ]
+},
+{
+  "id": 56,
+  "type": "interest",
+  "question": "When facing a problem, what is your first instinct?",
+  "answers": [
+    {
+      "text": "Analyze data",
+      "scores": {
+        "Data Science": 5,
+        "Statistics": 4
+      }
+    },
+    {
+      "text": "Talk with people involved",
+      "scores": {
+        "Psychology": 5,
+        "Law": 3
+      }
+    },
+    {
+      "text": "Build a solution",
+      "scores": {
+        "Engineering": 5,
+        "Software Engineering": 4
+      }
+    },
+    {
+      "text": "Create a strategy",
+      "scores": {
+        "Business Administration": 5,
+        "Marketing": 4
+      }
+    }
+  ]
+},
+{
+  "id": 57,
+  "type": "interest",
+  "question": "Which role sounds most interesting?",
+  "answers": [
+    {
+      "text": "Scientist",
+      "scores": {
+        "Physics": 5,
+        "Chemistry": 5
+      }
+    },
+    {
+      "text": "Doctor",
+      "scores": {
+        "Medicine": 5
+      }
+    },
+    {
+      "text": "CEO",
+      "scores": {
+        "Entrepreneurship": 5
+      }
+    },
+    {
+      "text": "Designer",
+      "scores": {
+        "Graphic Design": 5,
+        "UX/UI Design": 4
+      }
+    }
+  ]
+},
+{
+  "id": 58,
+  "type": "interest",
+  "question": "What sounds more satisfying?",
+  "answers": [
+    {
+      "text": "Finding patterns",
+      "scores": {
+        "Data Science": 5,
+        "Mathematics": 4
+      }
+    },
+    {
+      "text": "Helping someone succeed",
+      "scores": {
+        "Psychology": 5,
+        "Education": 4
+      }
+    },
+    {
+      "text": "Launching a product",
+      "scores": {
+        "Entrepreneurship": 5,
+        "Marketing": 4
+      }
+    },
+    {
+      "text": "Creating a design",
+      "scores": {
+        "Industrial Design": 5,
+        "Graphic Design": 4
+      }
+    }
+  ]
+},
+{
+  "id": 59,
+  "type": "interest",
+  "question": "What type of success do you admire most?",
+  "answers": [
+    {
+      "text": "Scientific discovery",
+      "scores": {
+        "Biology": 5,
+        "Physics": 5
+      }
+    },
+    {
+      "text": "Saving lives",
+      "scores": {
+        "Medicine": 5
+      }
+    },
+    {
+      "text": "Building wealth",
+      "scores": {
+        "Finance": 5,
+        "Entrepreneurship": 4
+      }
+    },
+    {
+      "text": "Creating culture",
+      "scores": {
+        "Music": 5,
+        "Literature": 4
+      }
+    }
+  ]
+},
+{
+  "id": 60,
+  "type": "interest",
+  "question": "What sounds more exciting?",
+  "answers": [
+    {
+      "text": "Writing code",
+      "scores": {
+        "Software Engineering": 5
+      }
+    },
+    {
+      "text": "Diagnosing patients",
+      "scores": {
+        "Medicine": 5
+      }
+    },
+    {
+      "text": "Negotiating deals",
+      "scores": {
+        "Business Administration": 5
+      }
+    },
+    {
+      "text": "Designing experiences",
+      "scores": {
+        "UX/UI Design": 5
+      }
+    }
+  ]
+},
+{
+  "id": 61,
+  "type": "interest",
+  "question": "Which would you rather do?",
+  "answers": [
+    {
+      "text": "Work with technology",
+      "scores": {
+        "Artificial Intelligence": 4,
+        "Computer Science": 4
+      }
+    },
+    {
+      "text": "Work with people",
+      "scores": {
+        "Psychology": 4,
+        "Medicine": 4
+      }
+    },
+    {
+      "text": "Work with business",
+      "scores": {
+        "Finance": 4,
+        "Entrepreneurship": 4
+      }
+    },
+    {
+      "text": "Work with creativity",
+      "scores": {
+        "Graphic Design": 4,
+        "Music": 4
+      }
+    }
+  ]
+},
+{
+  "id": 62,
+  "type": "interest",
+  "question": "What kind of project excites you most?",
+  "answers": [
+    {
+      "text": "AI Assistant",
+      "scores": {
+        "Artificial Intelligence": 5
+      }
+    },
+    {
+      "text": "Medical Innovation",
+      "scores": {
+        "Medicine": 5
+      }
+    },
+    {
+      "text": "Startup Launch",
+      "scores": {
+        "Entrepreneurship": 5
+      }
+    },
+    {
+      "text": "Creative Campaign",
+      "scores": {
+        "Marketing": 5
+      }
+    }
+  ]
+},
+{
+  "id": 63,
+  "type": "interest",
+  "question": "How would friends describe you?",
+  "answers": [
+    {
+      "text": "Logical",
+      "scores": {
+        "Mathematics": 5,
+        "Computer Science": 4
+      }
+    },
+    {
+      "text": "Empathetic",
+      "scores": {
+        "Psychology": 5,
+        "Nursing": 4
+      }
+    },
+    {
+      "text": "Ambitious",
+      "scores": {
+        "Entrepreneurship": 5,
+        "Finance": 4
+      }
+    },
+    {
+      "text": "Creative",
+      "scores": {
+        "Graphic Design": 5,
+        "Music": 4
+      }
+    }
+  ]
+},
+{
+  "id": 64,
+  "type": "interest",
+  "question": "What sounds like your dream project?",
+  "answers": [
+    {
+      "text": "Advanced AI System",
+      "scores": {
+        "Artificial Intelligence": 5
+      }
+    },
+    {
+      "text": "Medical Research Center",
+      "scores": {
+        "Medicine": 5
+      }
+    },
+    {
+      "text": "Global Startup",
+      "scores": {
+        "Entrepreneurship": 5
+      }
+    },
+    {
+      "text": "Award-Winning Design",
+      "scores": {
+        "Industrial Design": 5
+      }
+    }
+  ]
+},
+{
+  "id": 65,
+  "type": "interest",
+  "question": "If you could instantly master one area, what would it be?",
+  "answers": [
+    {
+      "text": "Artificial Intelligence",
+      "scores": {
+        "Artificial Intelligence": 5
+      }
+    },
+    {
+      "text": "Medicine",
+      "scores": {
+        "Medicine": 5
+      }
+    },
+    {
+      "text": "Entrepreneurship",
+      "scores": {
+        "Entrepreneurship": 5
+      }
+    },
+    {
+      "text": "Design",
+      "scores": {
+        "Industrial Design": 5,
+        "Graphic Design": 4
+      }
+    }
+  ]
+},
+{
+  "id": 66,
+  "type": "personality",
+  "question": "How do you learn fastest?",
+  "answers": [
+    {"text":"Watching videos","learningStyle":"Visual"},
+    {"text":"Reading books","learningStyle":"Reading"},
+    {"text":"Building projects","learningStyle":"Hands-On"},
+    {"text":"Discussing with others","learningStyle":"Social"}
+  ]
+},
+{
+  "id": 67,
+  "type": "personality",
+  "question": "When learning something new you usually...",
+  "answers": [
+    {"text":"Watch tutorials","learningStyle":"Visual"},
+    {"text":"Read documentation","learningStyle":"Reading"},
+    {"text":"Experiment immediately","learningStyle":"Hands-On"},
+    {"text":"Ask someone to explain","learningStyle":"Social"}
+  ]
+},
+{
+  "id": 68,
+  "type": "personality",
+  "question": "Do you prefer working...",
+  "answers": [
+    {"text":"Alone","personality":"Independent"},
+    {"text":"With a team","personality":"Collaborative"},
+    {"text":"Leading others","personality":"Leader"},
+    {"text":"Depends on the project","personality":"Flexible"}
+  ]
+},
+{
+  "id": 69,
+  "type": "personality",
+  "question": "Which describes you best?",
+  "answers": [
+    {"text":"Organized","personality":"Structured"},
+    {"text":"Creative","personality":"Creative"},
+    {"text":"Analytical","personality":"Analytical"},
+    {"text":"Empathetic","personality":"Empathetic"}
+  ]
+},
+{
+  "id": 70,
+  "type": "personality",
+  "question": "How do you prepare for exams?",
+  "answers": [
+    {"text":"Make summaries","learningStyle":"Reading"},
+    {"text":"Watch review videos","learningStyle":"Visual"},
+    {"text":"Practice exercises","learningStyle":"Hands-On"},
+    {"text":"Study with friends","learningStyle":"Social"}
+  ]
+},
+{
+  "id": 71,
+  "type": "personality",
+  "question": "What motivates you more?",
+  "answers": [
+    {"text":"Achieving goals","personality":"Achievement"},
+    {"text":"Helping others","personality":"Service"},
+    {"text":"Learning new things","personality":"Curious"},
+    {"text":"Building something great","personality":"Builder"}
+  ]
+},
+{
+  "id": 72,
+  "type": "personality",
+  "question": "How do you usually solve problems?",
+  "answers": [
+    {"text":"Research first","personality":"Analytical"},
+    {"text":"Try immediately","personality":"Action-Oriented"},
+    {"text":"Ask for advice","personality":"Collaborative"},
+    {"text":"Think creatively","personality":"Creative"}
+  ]
+},
+{
+  "id": 73,
+  "type": "personality",
+  "question": "Which learning resource do you prefer?",
+  "answers": [
+    {"text":"YouTube","learningStyle":"Visual"},
+    {"text":"Books","learningStyle":"Reading"},
+    {"text":"Projects","learningStyle":"Hands-On"},
+    {"text":"Mentors","learningStyle":"Social"}
+  ]
+},
+{
+  "id": 74,
+  "type": "personality",
+  "question": "Do you consider yourself...",
+  "answers": [
+    {"text":"Introverted","personality":"Introvert"},
+    {"text":"Extroverted","personality":"Extrovert"},
+    {"text":"Balanced","personality":"Ambivert"},
+    {"text":"Depends on situation","personality":"Flexible"}
+  ]
+},
+{
+  "id": 75,
+  "type": "personality",
+  "question": "What keeps you focused?",
+  "answers": [
+    {"text":"Clear goals","personality":"Structured"},
+    {"text":"Curiosity","personality":"Curious"},
+    {"text":"Deadlines","personality":"Disciplined"},
+    {"text":"Competition","personality":"Competitive"}
+  ]
+},
+{
+  "id": 76,
+  "type": "personality",
+  "question": "When facing a challenge...",
+  "answers": [
+    {"text":"Stay calm and analyze","personality":"Analytical"},
+    {"text":"Take action quickly","personality":"Action-Oriented"},
+    {"text":"Ask for support","personality":"Collaborative"},
+    {"text":"Think outside the box","personality":"Creative"}
+  ]
+},
+{
+  "id": 77,
+  "type": "personality",
+  "question": "What type of tasks do you enjoy?",
+  "answers": [
+    {"text":"Logical tasks","personality":"Analytical"},
+    {"text":"Creative tasks","personality":"Creative"},
+    {"text":"Helping people","personality":"Empathetic"},
+    {"text":"Leading projects","personality":"Leader"}
+  ]
+},
+{
+  "id": 78,
+  "type": "personality",
+  "question": "How do you manage your time?",
+  "answers": [
+    {"text":"Very organized","personality":"Structured"},
+    {"text":"Flexible schedule","personality":"Flexible"},
+    {"text":"Last minute","personality":"Spontaneous"},
+    {"text":"Depends on priorities","personality":"Adaptive"}
+  ]
+},
+{
+  "id": 79,
+  "type": "personality",
+  "question": "How do you feel about risk?",
+  "answers": [
+    {"text":"Love it","personality":"Risk-Taker"},
+    {"text":"Comfortable with some risk","personality":"Balanced"},
+    {"text":"Prefer stability","personality":"Stable"},
+    {"text":"Depends on reward","personality":"Strategic"}
+  ]
+},
+{
+  "id": 80,
+  "type": "personality",
+  "question": "What describes your ideal future?",
+  "answers": [
+    {"text":"Continuous learning","personality":"Curious"},
+    {"text":"Leadership roles","personality":"Leader"},
+    {"text":"Helping society","personality":"Service"},
+    {"text":"Building innovative things","personality":"Builder"}
+  ]
+},
+{
+  "id": 81,
+  "type": "profile",
+  "question": "How many hours per week can you dedicate to learning?",
+  "answers": [
+    {"text":"1-3 hours","studyTime":"low"},
+    {"text":"4-7 hours","studyTime":"medium"},
+    {"text":"8-15 hours","studyTime":"high"},
+    {"text":"15+ hours","studyTime":"very_high"}
+  ]
+},
+{
+  "id": 82,
+  "type": "profile",
+  "question": "Do you have access to a personal computer?",
+  "answers": [
+    {"text":"Yes, every day","computer":"full"},
+    {"text":"Sometimes","computer":"partial"},
+    {"text":"Rarely","computer":"limited"},
+    {"text":"No","computer":"none"}
+  ]
+},
+{
+  "id": 83,
+  "type": "profile",
+  "question": "Which language do you prefer for learning?",
+  "answers": [
+    {"text":"English","language":"english"},
+    {"text":"Spanish","language":"spanish"},
+    {"text":"Both","language":"both"},
+    {"text":"No preference","language":"any"}
+  ]
+},
+{
+  "id": 84,
+  "type": "profile",
+  "question": "Would you like to study abroad someday?",
+  "answers": [
+    {"text":"Definitely","abroad":"yes"},
+    {"text":"Maybe","abroad":"maybe"},
+    {"text":"Not sure","abroad":"unsure"},
+    {"text":"No","abroad":"no"}
+  ]
+},
+{
+  "id": 85,
+  "type": "profile",
+  "question": "How would you rate your current English level?",
+  "answers": [
+    {"text":"Beginner","english":1},
+    {"text":"Intermediate","english":3},
+    {"text":"Upper Intermediate","english":4},
+    {"text":"Advanced","english":5}
+  ]
+},
+{
+  "id": 86,
+  "type": "profile",
+  "question": "How would you rate your current Math level?",
+  "answers": [
+    {"text":"Beginner","math":1},
+    {"text":"Intermediate","math":3},
+    {"text":"Good","math":4},
+    {"text":"Advanced","math":5}
+  ]
+},
+{
+  "id": 87,
+  "type": "profile",
+  "question": "Do you prefer learning alone or with others?",
+  "answers": [
+    {"text":"Alone","studyMode":"solo"},
+    {"text":"Small groups","studyMode":"group"},
+    {"text":"Large communities","studyMode":"community"},
+    {"text":"Mix of both","studyMode":"mixed"}
+  ]
+},
+{
+  "id": 88,
+  "type": "profile",
+  "question": "What is your biggest obstacle right now?",
+  "answers": [
+    {"text":"Time","challenge":"time"},
+    {"text":"Money","challenge":"money"},
+    {"text":"Motivation","challenge":"motivation"},
+    {"text":"Lack of guidance","challenge":"guidance"}
+  ]
+},
+{
+  "id": 89,
+  "type": "profile",
+  "question": "How do you prefer to practice?",
+  "answers": [
+    {"text":"Projects","practice":"projects"},
+    {"text":"Exercises","practice":"exercises"},
+    {"text":"Reading","practice":"reading"},
+    {"text":"Videos","practice":"videos"}
+  ]
+},
+{
+  "id": 90,
+  "type": "profile",
+  "question": "Do you enjoy certifications?",
+  "answers": [
+    {"text":"Yes","certifications":"yes"},
+    {"text":"Sometimes","certifications":"maybe"},
+    {"text":"Not much","certifications":"little"},
+    {"text":"No","certifications":"no"}
+  ]
+},
+{
+  "id": 91,
+  "type": "profile",
+  "question": "What type of university interests you most?",
+  "answers": [
+    {"text":"Research University","university":"research"},
+    {"text":"Practical/Applied","university":"applied"},
+    {"text":"International","university":"international"},
+    {"text":"No preference","university":"any"}
+  ]
+},
+{
+  "id": 92,
+  "type": "profile",
+  "question": "Would scholarships be important for you?",
+  "answers": [
+    {"text":"Very important","scholarship":"high"},
+    {"text":"Important","scholarship":"medium"},
+    {"text":"Not very important","scholarship":"low"},
+    {"text":"Not needed","scholarship":"none"}
+  ]
+},
+{
+  "id": 93,
+  "type": "profile",
+  "question": "Which device do you use most often?",
+  "answers": [
+    {"text":"Laptop","device":"laptop"},
+    {"text":"Desktop","device":"desktop"},
+    {"text":"Tablet","device":"tablet"},
+    {"text":"Phone","device":"phone"}
+  ]
+},
+{
+  "id": 94,
+  "type": "profile",
+  "question": "How do you usually stay motivated?",
+  "answers": [
+    {"text":"Goals","motivation":"goals"},
+    {"text":"Competition","motivation":"competition"},
+    {"text":"Curiosity","motivation":"curiosity"},
+    {"text":"Helping others","motivation":"service"}
+  ]
+},
+{
+  "id": 95,
+  "type": "profile",
+  "question": "Would you like internship recommendations?",
+  "answers": [
+    {"text":"Yes","internships":"yes"},
+    {"text":"Maybe later","internships":"later"},
+    {"text":"Not now","internships":"not_now"},
+    {"text":"No","internships":"no"}
+  ]
+},
+{
+  "id": 96,
+  "type": "profile",
+  "question": "What learning pace do you prefer?",
+  "answers": [
+    {"text":"Slow and steady","pace":"slow"},
+    {"text":"Moderate","pace":"medium"},
+    {"text":"Fast","pace":"fast"},
+    {"text":"Intensive","pace":"intensive"}
+  ]
+},
+{
+  "id": 97,
+  "type": "profile",
+  "question": "How important is work-life balance to you?",
+  "answers": [
+    {"text":"Very important","balance":"high"},
+    {"text":"Important","balance":"medium"},
+    {"text":"Somewhat important","balance":"low"},
+    {"text":"Not a priority","balance":"none"}
+  ]
+},
+{
+  "id": 98,
+  "type": "profile",
+  "question": "What kind of resources do you prefer?",
+  "answers": [
+    {"text":"Free resources","resources":"free"},
+    {"text":"Premium courses","resources":"paid"},
+    {"text":"University content","resources":"academic"},
+    {"text":"Mix of everything","resources":"mixed"}
+  ]
+},
+{
+  "id": 99,
+  "type": "profile",
+  "question": "What is your main goal?",
+  "answers": [
+    {"text":"Get into university","goal":"university"},
+    {"text":"Get a job","goal":"job"},
+    {"text":"Start a business","goal":"startup"},
+    {"text":"Learn for personal growth","goal":"growth"}
+  ]
+},
+{
+  "id": 100,
+  "type": "profile",
+  "question": "What would you like FuturePilot to help you with the most?",
+  "answers": [
+    {"text":"Career discovery","futurepilot":"career"},
+    {"text":"Study roadmap","futurepilot":"roadmap"},
+    {"text":"University planning","futurepilot":"university"},
+    {"text":"Everything","futurepilot":"all"}
+  ]
+}
+]
