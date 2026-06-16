@@ -1,0 +1,773 @@
+[
+  {
+    "question": "What is your preferred way to understand a complex new topic?",
+    "type": "learningStyle",
+    "answers": [
+      {
+        "text": "Watching a video tutorial",
+        "learningStyle": "Visual",
+        "scores": { "TECH": 2, "SCIENCE": 1 }
+      },
+      {
+        "text": "Reading a detailed article",
+        "learningStyle": "Reading",
+        "scores": { "LAW": 1, "SCIENCE": 2 }
+      },
+      {
+        "text": "Building a hands-on project",
+        "learningStyle": "Kinesthetic",
+        "scores": { "TECH": 2, "ENGINEERING": 2 }
+      },
+      {
+        "text": "Discussing it with peers",
+        "learningStyle": "Social",
+        "scores": { "SOCIAL": 2, "EDUCATION": 1 }
+      }
+    ]
+  },
+
+  {
+    "question": "When working on a team project, which role do you naturally take?",
+    "type": "teamwork",
+    "answers": [
+      {
+        "text": "The organized leader",
+        "scores": { "BUSINESS": 2, "LAW": 1 }
+      },
+      {
+        "text": "The creative idea generator",
+        "scores": { "ARTS": 2, "MARKETING": 1 }
+      },
+      {
+        "text": "The technical problem solver",
+        "scores": { "TECH": 2, "SCIENCE": 1 }
+      },
+      {
+        "text": "The mediator and supporter",
+        "scores": { "SOCIAL": 2, "HEALTH": 1 }
+      }
+    ]
+  },
+
+  {
+    "question": "Solve for x: 3x - 7 = 14.",
+    "type": "math",
+    "answers": [
+      {
+        "text": "x = 7",
+        "math": 1,
+        "scores": { "MATHEMATICS": 2 }
+      },
+      {
+        "text": "x = 5",
+        "math": 0
+      },
+      {
+        "text": "x = 21",
+        "math": 0
+      },
+      {
+        "text": "Not sure",
+        "math": 0
+      }
+    ]
+  },
+
+  {
+    "question": "Choose the correct sentence:",
+    "type": "english",
+    "answers": [
+      {
+        "text": "She don't like reading books.",
+        "english": 0
+      },
+      {
+        "text": "She doesn't likes reading books.",
+        "english": 0
+      },
+      {
+        "text": "She doesn't like reading books.",
+        "english": 1
+      },
+      {
+        "text": "She not like reading books.",
+        "english": 0
+      }
+    ]
+  },
+
+  {
+    "question": "Which activity sounds most exciting for a weekend project?",
+    "type": "interest",
+    "answers": [
+      {
+        "text": "Coding a simple mobile app",
+        "scores": { "TECH": 3 }
+      },
+      {
+        "text": "Writing a short fictional story",
+        "scores": { "ARTS": 3 }
+      },
+      {
+        "text": "Analyzing stock market trends",
+        "scores": { "BUSINESS": 3 }
+      },
+      {
+        "text": "Volunteering at an animal shelter",
+        "scores": { "HEALTH": 2, "SOCIAL": 1 }
+      }
+    ]
+  },
+
+  {
+    "question": "How do you usually react when your daily plans suddenly change?",
+    "type": "personality",
+    "answers": [
+      {
+        "text": "I adapt quickly and easily.",
+        "scores": { "BUSINESS": 1, "SOCIAL": 1 }
+      },
+      {
+        "text": "I feel stressed and anxious.",
+        "scores": {}
+      },
+      {
+        "text": "I create a new plan.",
+        "scores": { "ENGINEERING": 2, "BUSINESS": 1 }
+      },
+      {
+        "text": "Not sure",
+        "scores": {}
+      }
+    ]
+  },
+
+  {
+    "question": "If a laptop stops working, what is your first reaction?",
+    "type": "problemSolving",
+    "answers": [
+      {
+        "text": "Researching the error code online",
+        "scores": { "TECH": 2 }
+      },
+      {
+        "text": "Opening it to check parts",
+        "scores": { "ENGINEERING": 2 }
+      },
+      {
+        "text": "Asking an expert for help",
+        "scores": { "SOCIAL": 1 }
+      },
+      {
+        "text": "None of these",
+        "scores": {}
+      }
+    ]
+  },
+
+  {
+    "question": "What type of content do you consume the most online?",
+    "type": "learningStyle",
+    "answers": [
+      {
+        "text": "Documentaries and educational blogs",
+        "learningStyle": "Reading",
+        "scores": { "SCIENCE": 2 }
+      },
+      {
+        "text": "Visual arts and design portfolios",
+        "learningStyle": "Visual",
+        "scores": { "ARTS": 2 }
+      },
+      {
+        "text": "Tech reviews and coding guides",
+        "learningStyle": "Reading",
+        "scores": { "TECH": 2 }
+      },
+      {
+        "text": "Podcasts about human behavior",
+        "learningStyle": "Social",
+        "scores": { "SOCIAL": 2 }
+      }
+    ]
+  },
+
+  {
+    "question": "Find the next number in the pattern: 2, 4, 8, 16, ...",
+    "type": "math",
+    "answers": [
+      {
+        "text": "32",
+        "math": 1,
+        "scores": { "MATHEMATICS": 2 }
+      },
+      {
+        "text": "24",
+        "math": 0
+      },
+      {
+        "text": "20",
+        "math": 0
+      },
+      {
+        "text": "Not sure",
+        "math": 0
+      }
+    ]
+  },
+
+  {
+    "question": "Complete the sentence: If it rains tomorrow, we _______ go to the park.",
+    "type": "english",
+    "answers": [
+      {
+        "text": "will not",
+        "english": 1
+      },
+      {
+        "text": "would not",
+        "english": 0
+      },
+      {
+        "text": "did not",
+        "english": 0
+      },
+      {
+        "text": "None of these",
+        "english": 0
+      }
+    ]
+  },
+  {
+    "question": "Which global issue worries you the most?",
+    "type": "interest",
+    "answers": [
+      { "text": "Climate change and pollution", "cluster": "environment" },
+      { "text": "Cyber attacks and data privacy", "cluster": "tech" },
+      { "text": "Economic inequality and poverty", "cluster": "business" },
+      { "text": "Mental health crises", "cluster": "health" }
+    ]
+  },
+
+  {
+    "question": "How do you prefer to express your original ideas?",
+    "type": "creativity",
+    "answers": [
+      { "text": "Through drawings or digital art", "cluster": "creative" },
+      { "text": "Through music or writing songs", "cluster": "creative" },
+      { "text": "Through building systems or code", "cluster": "tech" },
+      { "text": "Through organizing community events", "cluster": "lawSocial" }
+    ]
+  },
+
+  {
+    "question": "What is the area of a rectangle with length 8 and width 5?",
+    "type": "math",
+    "answers": [
+      { "text": "40", "math": 1 },
+      { "text": "13", "math": 0 },
+      { "text": "26", "math": 0 },
+      { "text": "Not sure", "math": 0 }
+    ]
+  },
+
+  {
+    "question": "What is the antonym of the word 'Generous'?",
+    "type": "english",
+    "answers": [
+      { "text": "Selfish", "english": 1 },
+      { "text": "Kind", "english": 0 },
+      { "text": "Happy", "english": 0 },
+      { "text": "None of these", "english": 0 }
+    ]
+  },
+
+  {
+    "question": "In a group disagreement, what is your typical behavior?",
+    "type": "teamwork",
+    "answers": [
+      { "text": "Listening to all sides calmly", "cluster": "lawSocial" },
+      { "text": "Defending my point logically", "cluster": "lawSocial" },
+      { "text": "Finding a quick compromise", "cluster": "business" },
+      { "text": "Avoiding the conflict entirely", "cluster": "creative" }
+    ]
+  },
+
+  {
+    "question": "Which school subject do you genuinely enjoy the most?",
+    "type": "academic",
+    "answers": [
+      { "text": "Biology and Chemistry", "cluster": "science" },
+      { "text": "History and Social Studies", "cluster": "lawSocial" },
+      { "text": "Algebra and Geometry", "cluster": "science" },
+      { "text": "Computer Science and Technology", "cluster": "tech" }
+    ]
+  },
+
+  {
+    "question": "When studying for exams, which method helps you remember best?",
+    "type": "learningStyle",
+    "answers": [
+      {
+        "text": "Drawing mind maps and diagrams",
+        "learningStyle": "Visual"
+      },
+      {
+        "text": "Explaining concepts to a friend",
+        "learningStyle": "Social"
+      },
+      {
+        "text": "Re-reading my highlighted notes",
+        "learningStyle": "Reading/Writing"
+      },
+      {
+        "text": "Practicing with past exam questions",
+        "learningStyle": "Kinesthetic"
+      }
+    ]
+  },
+
+  {
+    "question": "If you discover a security flaw on a website, you:",
+    "type": "problemSolving",
+    "answers": [
+      { "text": "Try to understand the glitch", "cluster": "tech" },
+      { "text": "Report it to the admins", "cluster": "lawSocial" },
+      { "text": "Ignore it and leave", "cluster": "creative" },
+      { "text": "Not sure", "cluster": "creative" }
+    ]
+  },
+
+  {
+    "question": "Calculate: 15% of 200.",
+    "type": "math",
+    "answers": [
+      { "text": "30", "math": 1 },
+      { "text": "15", "math": 0 },
+      { "text": "20", "math": 0 },
+      { "text": "Not sure", "math": 0 }
+    ]
+  },
+
+  {
+    "question": "Identify the past participle form of the verb 'Go':",
+    "type": "english",
+    "answers": [
+      { "text": "Gone", "english": 1 },
+      { "text": "Went", "english": 0 },
+      { "text": "Going", "english": 0 },
+      { "text": "Goes", "english": 0 }
+    ]
+  },
+  {
+    "question": "Which working environment sounds most appealing to you?",
+    "type": "personality",
+    "answers": [
+      { "text": "A fast-paced corporate office", "cluster": "business" },
+      { "text": "A quiet research laboratory", "cluster": "science" },
+      { "text": "A creative design studio", "cluster": "creative" },
+      { "text": "An outdoor field project", "cluster": "environment" }
+    ]
+  },
+
+  {
+    "question": "What motivates you the most to finish a difficult task?",
+    "type": "personality",
+    "answers": [
+      { "text": "The satisfaction of solving it", "cluster": "tech" },
+      { "text": "The recognition from other people", "cluster": "business" },
+      { "text": "The financial reward afterwards", "cluster": "business" },
+      { "text": "Helping someone in need", "cluster": "health" }
+    ]
+  },
+
+  {
+    "question": "How do you approach a massive, overwhelming school project?",
+    "type": "problemSolving",
+    "answers": [
+      { "text": "Breaking it into small steps", "cluster": "tech" },
+      { "text": "Starting with the easiest part", "cluster": "business" },
+      { "text": "Brainstorming creative ideas first", "cluster": "creative" },
+      { "text": "None of these", "cluster": "lawSocial" }
+    ]
+  },
+
+  {
+    "question": "Which skill would you like to master next?",
+    "type": "hobbies",
+    "answers": [
+      { "text": "Public speaking and persuasion", "cluster": "lawSocial" },
+      { "text": "Data analysis and forecasting", "cluster": "tech" },
+      { "text": "Video editing and animation", "cluster": "creative" },
+      { "text": "Patient care and first aid", "cluster": "health" }
+    ]
+  },
+
+  {
+    "question": "If 2y + 4 = 12, what is the value of y?",
+    "type": "math",
+    "answers": [
+      { "text": "4", "math": 1 },
+      { "text": "8", "math": 0 },
+      { "text": "6", "math": 0 },
+      { "text": "Not sure", "math": 0 }
+    ]
+  },
+
+  {
+    "question": "Choose the option that correctly completes: 'They _______ football since morning.'",
+    "type": "english",
+    "answers": [
+      { "text": "have been playing", "english": 1 },
+      { "text": "has been playing", "english": 0 },
+      { "text": "are playing", "english": 0 },
+      { "text": "None of these", "english": 0 }
+    ]
+  },
+
+  {
+    "question": "When visiting a new city, what attracts you first?",
+    "type": "interest",
+    "answers": [
+      { "text": "The modern architecture and bridges", "cluster": "science" },
+      { "text": "The local museums and history", "cluster": "lawSocial" },
+      { "text": "The business districts and tech", "cluster": "tech" },
+      { "text": "The nature parks and wildlife", "cluster": "environment" }
+    ]
+  },
+
+  {
+    "question": "How do you prefer to receive feedback on your performance?",
+    "type": "learningStyle",
+    "answers": [
+      {
+        "text": "Direct and data-driven statistics",
+        "learningStyle": "Logical"
+      },
+      {
+        "text": "Constructive, empathetic conversation",
+        "learningStyle": "Social"
+      },
+      {
+        "text": "Visual examples of improvements",
+        "learningStyle": "Visual"
+      },
+      {
+        "text": "Not sure",
+        "learningStyle": "Reading/Writing"
+      }
+    ]
+  },
+
+  {
+    "question": "Which task feels less tedious to you?",
+    "type": "personality",
+    "answers": [
+      { "text": "Organizing large messy datasets", "cluster": "tech" },
+      { "text": "Designing a presentation layout", "cluster": "creative" },
+      { "text": "Writing a detailed essay", "cluster": "lawSocial" },
+      { "text": "None of these", "cluster": "business" }
+    ]
+  },
+
+  {
+    "question": "When designing something, what is your main priority?",
+    "type": "creativity",
+    "answers": [
+      { "text": "It must function perfectly.", "cluster": "tech" },
+      { "text": "It must look beautiful.", "cluster": "creative" },
+      { "text": "It must be completely unique.", "cluster": "creative" },
+      { "text": "It must help people.", "cluster": "health" }
+    ]
+  },
+  {
+    "question": "A smartphone costs $200. It gets a 10% discount. Price?",
+    "type": "math",
+    "answers": [
+      { "text": "$180", "math": 1 },
+      { "text": "$190", "math": 0 },
+      { "text": "$170", "math": 0 },
+      { "text": "Not sure", "math": 0 }
+    ]
+  },
+
+  {
+    "question": "Which word is a synonym for 'Accurate'?",
+    "type": "english",
+    "answers": [
+      { "text": "Precise", "english": 1 },
+      { "text": "Vague", "english": 0 },
+      { "text": "Fast", "english": 0 },
+      { "text": "None of these", "english": 0 }
+    ]
+  },
+
+  {
+    "question": "Which topic sounds most interesting to study in depth?",
+    "type": "academic",
+    "answers": [
+      { "text": "Human brain chemistry", "cluster": "health" },
+      { "text": "International trade laws", "cluster": "lawSocial" },
+      { "text": "Machine learning algorithms", "cluster": "tech" },
+      { "text": "Renewable energy systems", "cluster": "environment" }
+    ]
+  },
+
+  {
+    "question": "What is your stance during a high-stakes group debate?",
+    "type": "teamwork",
+    "answers": [
+      { "text": "Presenting facts and data clearly", "cluster": "science" },
+      { "text": "Connecting emotionally with listeners", "cluster": "lawSocial" },
+      { "text": "Structuring the argument's strategy", "cluster": "business" },
+      { "text": "Not sure", "cluster": "creative" }
+    ]
+  },
+
+  {
+    "question": "If a creative project has strict rules, you feel:",
+    "type": "creativity",
+    "answers": [
+      { "text": "Motivated to innovate within rules", "cluster": "creative" },
+      { "text": "Frustrated and creatively blocked", "cluster": "creative" },
+      { "text": "Comfortable having clear boundaries", "cluster": "business" },
+      { "text": "None of these", "cluster": "lawSocial" }
+    ]
+  },
+
+  {
+    "question": "Which tool would you prefer to learn how to use?",
+    "type": "hobbies",
+    "answers": [
+      { "text": "A financial budget calculator", "cluster": "business" },
+      { "text": "A 3D modeling software", "cluster": "creative" },
+      { "text": "A laboratory microscope", "cluster": "science" },
+      { "text": "A professional video camera", "cluster": "creative" }
+    ]
+  },
+
+  {
+    "question": "Simplify the expression: 4(x + 2) - 3.",
+    "type": "math",
+    "answers": [
+      { "text": "4x + 5", "math": 1 },
+      { "text": "4x + 8", "math": 0 },
+      { "text": "4x - 1", "math": 0 },
+      { "text": "Not sure", "math": 0 }
+    ]
+  },
+
+  {
+    "question": "What is the correct spelling?",
+    "type": "english",
+    "answers": [
+      { "text": "Environment", "english": 1 },
+      { "text": "Enviroment", "english": 0 },
+      { "text": "Environement", "english": 0 },
+      { "text": "None of these", "english": 0 }
+    ]
+  },
+
+  {
+    "question": "What do you do when a complex problem lacks instructions?",
+    "type": "problemSolving",
+    "answers": [
+      { "text": "Experiment until something works", "cluster": "tech" },
+      { "text": "Analyze similar cases logically", "cluster": "science" },
+      { "text": "Ask peers for their opinion", "cluster": "lawSocial" },
+      { "text": "Not sure", "cluster": "creative" }
+    ]
+  },
+
+  {
+    "question": "Which description fits your personality best?",
+    "type": "personality",
+    "answers": [
+      { "text": "Analytical, precise, and quiet", "cluster": "science" },
+      { "text": "Empathetic, helpful, and social", "cluster": "health" },
+      { "text": "Ambitious, persuasive, and energetic", "cluster": "business" },
+      { "text": "Creative, spontaneous, and expressive", "cluster": "creative" }
+    ]
+  },
+  {
+    "question": "If you could design a new app, it would focus on:",
+    "type": "interest",
+    "answers": [
+      { "text": "Detecting health symptoms early", "cluster": "health" },
+      { "text": "Automating online business sales", "cluster": "business" },
+      { "text": "Connecting musicians worldwide", "cluster": "creative" },
+      { "text": "Securing personal passwords safely", "cluster": "tech" }
+    ]
+  },
+
+  {
+    "question": "How do you prefer to memorize complex terminology?",
+    "type": "learningStyle",
+    "answers": [
+      {
+        "text": "Using digital flashcards repeatedly",
+        "learningStyle": "Reading/Writing"
+      },
+      {
+        "text": "Writing definitions in my own words",
+        "learningStyle": "Reading/Writing"
+      },
+      {
+        "text": "Creating funny acronyms",
+        "learningStyle": "Visual"
+      },
+      {
+        "text": "None of these",
+        "learningStyle": "Logical"
+      }
+    ]
+  },
+
+  {
+    "question": "A car travels 60 miles per hour. Distance in 3 hours?",
+    "type": "math",
+    "answers": [
+      { "text": "180 miles", "math": 1 },
+      { "text": "120 miles", "math": 0 },
+      { "text": "200 miles", "math": 0 },
+      { "text": "Not sure", "math": 0 }
+    ]
+  },
+
+  {
+    "question": "Select the sentence with correct punctuation:",
+    "type": "english",
+    "answers": [
+      {
+        "text": "Although he was tired, he finished.",
+        "english": 1
+      },
+      {
+        "text": "Although he was tired he finished.",
+        "english": 0
+      },
+      {
+        "text": "Although, he was tired he finished.",
+        "english": 0
+      },
+      {
+        "text": "None of these",
+        "english": 0
+      }
+    ]
+  },
+
+  {
+    "question": "In a team, how do you handle an uncooperative member?",
+    "type": "teamwork",
+    "answers": [
+      {
+        "text": "Talking to them privately first",
+        "cluster": "lawSocial"
+      },
+      {
+        "text": "Reporting them to the supervisor",
+        "cluster": "business"
+      },
+      {
+        "text": "Doing their part of work",
+        "cluster": "health"
+      },
+      {
+        "text": "Not sure",
+        "cluster": "creative"
+      }
+    ]
+  },
+
+  {
+    "question": "Which elective course sounds most appealing?",
+    "type": "academic",
+    "answers": [
+      {
+        "text": "Introduction to Public Relations",
+        "cluster": "lawSocial"
+      },
+      {
+        "text": "Principles of Cybersecurity",
+        "cluster": "tech"
+      },
+      {
+        "text": "Basic Veterinary Science",
+        "cluster": "health"
+      },
+      {
+        "text": "None of these",
+        "cluster": "creative"
+      }
+    ]
+  },
+
+  {
+    "question": "When solving a puzzle, what is your strategy?",
+    "type": "problemSolving",
+    "answers": [
+      {
+        "text": "Sorting all pieces by color",
+        "cluster": "creative"
+      },
+      {
+        "text": "Building the outer borders first",
+        "cluster": "tech"
+      },
+      {
+        "text": "Fitting pieces together randomly",
+        "cluster": "creative"
+      },
+      {
+        "text": "Not sure",
+        "cluster": "lawSocial"
+      }
+    ]
+  },
+
+  {
+    "question": "What type of success matters most to you?",
+    "type": "personality",
+    "answers": [
+      {
+        "text": "Making a massive social impact",
+        "cluster": "lawSocial"
+      },
+      {
+        "text": "Reaching high financial freedom",
+        "cluster": "business"
+      },
+      {
+        "text": "Creating masterful works of art",
+        "cluster": "creative"
+      },
+      {
+        "text": "Discovering new scientific facts",
+        "cluster": "science"
+      }
+    ]
+  },
+
+  {
+    "question": "If a triangle has angles 60° and 60°, what is the third angle?",
+    "type": "math",
+    "answers": [
+      { "text": "60°", "math": 1 },
+      { "text": "90°", "math": 0 },
+      { "text": "120°", "math": 0 },
+      { "text": "Not sure", "math": 0 }
+    ]
+  },
+
+  {
+    "question": "Choose the correct preposition: 'He is interested _______ learning AI.'",
+    "type": "english",
+    "answers": [
+      { "text": "in", "english": 1 },
+      { "text": "on", "english": 0 },
+      { "text": "at", "english": 0 },
+      { "text": "about", "english": 0 }
+    ]
+  }
+]

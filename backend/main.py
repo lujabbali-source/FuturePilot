@@ -9,25 +9,25 @@ app = FastAPI()
 
 # Archivos estáticos
 app.mount(
-    "/backbend",
-    StaticFiles(directory="backbend"),
+    "/Frontend",
+    StaticFiles(directory="Frontend"),
     name="static"
 )
+#app.mount(
+#   "/assets",
+#    StaticFiles(directory="/assets"),
+#   name="assets"
+#)
 
-app.mount(
-    "/assets",
-    StaticFiles(directory="."),
-    name="assets"
-)
 from fastapi.responses import FileResponse
 
 @app.get("/style.css")
 def style_css():
-    return FileResponse("style.css")
+    return FileResponse("Frontend/style.css")
 
 @app.get("/futurepilot-logo.png")
 def logo():
-    return FileResponse("futurepilot-logo.png")
+    return FileResponse("Frontend/futurepilot-logo.png")
 
 class AssessmentResult(BaseModel):
     career: str
@@ -39,42 +39,42 @@ class AssessmentResult(BaseModel):
 
 @app.get("/")
 def home():
-    return FileResponse("index.html")
+    return FileResponse("Frontend/index.html")
 
 
 # ASSESSMENT
 
 @app.get("/assessment")
 def assessment_page():
-    return FileResponse("backbend/assessment.html")
+    return FileResponse("Frontend/assessment.html")
 
 
 # CAREERS
 
 @app.get("/careers")
 def careers_page():
-    return FileResponse("backbend/careers.html")
+    return FileResponse("Frontend/careers.html")
 
 
 # ROADMAP
 
 @app.get("/roadmap")
 def roadmap_page():
-    return FileResponse("backbend/roadmap.html")
+    return FileResponse("Frontend/roadmap.html")
 
 
 # JOURNEY
 
 @app.get("/journey")
 def journey_page():
-    return FileResponse("backbend/journey.html")
+    return FileResponse("Frontend/journey.html")
 
 
 # FLIGHTPLAN
 
 @app.get("/flightplan")
 def flightplan_page():
-    return FileResponse("backbend/flightplan.html")
+    return FileResponse("Frontend/flightplan.html")
 
 
 # API

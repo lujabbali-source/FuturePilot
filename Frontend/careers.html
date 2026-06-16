@@ -163,53 +163,67 @@ id="searchInput">
 
 <script>
 
-const careers = [
+const careerMap = {
 
-"Software Engineering",
-"Artificial Intelligence",
-"Data Science",
-"Cybersecurity",
-"Computer Science",
-"UX/UI Design",
-"Game Development",
-"Cloud Engineering",
+    TECH: [
+        "Software Engineering",
+        "Artificial Intelligence",
+        "Data Science",
+        "Cybersecurity",
+        "Computer Science",
+        "UX/UI Design",
+        "Game Development",
+        "Cloud Engineering"
+    ],
 
-"Medicine",
-"Nursing",
-"Dentistry",
-"Psychology",
-"Veterinary Medicine",
-"Physiotherapy",
+    HEALTH: [
+        "Medicine",
+        "Nursing",
+        "Dentistry",
+        "Psychology",
+        "Veterinary Medicine",
+        "Physiotherapy"
+    ],
 
-"Law",
-"Political Science",
-"International Relations",
-"Journalism",
-"Education",
+    SOCIAL: [
+        "Law",
+        "Political Science",
+        "International Relations",
+        "Journalism",
+        "Education"
+    ],
 
-"Business Administration",
-"Finance",
-"Economics",
-"Marketing",
-"Accounting",
+    BUSINESS: [
+        "Business Administration",
+        "Finance",
+        "Economics",
+        "Marketing",
+        "Accounting"
+    ],
 
-"Biology",
-"Chemistry",
-"Physics",
-"Mathematics",
-"Astronomy",
+    SCIENCE: [
+        "Biology",
+        "Chemistry",
+        "Physics",
+        "Mathematics",
+        "Astronomy"
+    ],
 
-"Graphic Design",
-"Industrial Design",
-"Music",
-"Literature",
-"History",
+    ARTS: [
+        "Graphic Design",
+        "Industrial Design",
+        "Music",
+        "Literature",
+        "History"
+    ],
 
-"Environmental Engineering",
-"Agronomy",
-"Agroindustry"
+    ENVIRONMENT: [
+        "Environmental Engineering",
+        "Agronomy",
+        "Agroindustry"
+    ]
 
-];
+};
 
 const grid = document.getElementById("careerGrid");
 

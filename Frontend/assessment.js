@@ -1,16 +1,95 @@
 // FuturePilot Assessment Engine
+const careerMap = {
 
+    TECH: [
+        "Software Engineering",
+        "Artificial Intelligence",
+        "Data Science",
+        "Cybersecurity",
+        "Computer Science",
+        "UX/UI Design",
+        "Game Development",
+        "Cloud Engineering"
+    ],
+
+    HEALTH: [
+        "Medicine",
+        "Nursing",
+        "Dentistry",
+        "Psychology",
+        "Veterinary Medicine",
+        "Physiotherapy"
+    ],
+
+    SOCIAL: [
+        "Law",
+        "Political Science",
+        "International Relations",
+        "Journalism",
+        "Education"
+    ],
+
+    BUSINESS: [
+        "Business Administration",
+        "Finance",
+        "Economics",
+        "Marketing",
+        "Accounting"
+    ],
+
+    SCIENCE: [
+        "Biology",
+        "Chemistry",
+        "Physics",
+        "Mathematics",
+        "Astronomy"
+    ],
+
+    ARTS: [
+        "Graphic Design",
+        "Industrial Design",
+        "Music",
+        "Literature",
+        "History"
+    ],
+
+    ENVIRONMENT: [
+        "Environmental Engineering",
+        "Agronomy",
+        "Agroindustry"
+    ]
+
+};
 let questions = [];
 let currentQuestion = 0;
 
 let results = {
-    careerScores: {},
-    learningStyle: null,
-    mathScore: 0,
-    englishScore: 0,
-    universityGoal: null
-};
 
+   clusters: {
+    TECH: 0,
+    HEALTH: 0,
+    BUSINESS: 0,
+    SCIENCE: 0,
+    ARTS: 0,
+    SOCIAL: 0,
+    ENVIRONMENT: 0
+},
+
+    learningStyle: null,
+
+    mathScore: 0,
+
+    englishScore: 0,
+
+    teamwork: 0,
+
+    creativity: 0,
+
+    problemSolving: 0,
+
+    universityGoal: null
+
+};
 const questionContainer =
 document.getElementById("question-container");
 
@@ -23,7 +102,7 @@ document.getElementById("progress-fill");
 async function loadQuestions(){
 
     const response =
-    await fetch("/backbend/questions.json");
+    await fetch("/Frontend/questions.json");
 
     questions =
     await response.json();
@@ -34,10 +113,10 @@ async function loadQuestions(){
 function showQuestion(){
 
     if(
+        currentQuestion === 9 ||
         currentQuestion === 19 ||
-        currentQuestion === 39 ||
-        currentQuestion === 59 ||
-        currentQuestion === 79
+        currentQuestion === 29 ||
+        currentQuestion === 39
     ){
         showFlightTransition();
         return;
@@ -54,30 +133,30 @@ function showQuestion(){
 
     let flightName = "";
 
-    if(currentQuestion < 20){
+    if(currentQuestion < 10){
 
         flightName =
         "Flight 1 — Discover Your Path";
 
-    }else if(currentQuestion < 40){
+    }else if(currentQuestion < 20){
 
         flightName =
         "Flight 2 — Explore Your Interests";
 
-    }else if(currentQuestion < 60){
+    }else if(currentQuestion < 30){
 
         flightName =
         "Flight 3 — Understand Your Strengths";
 
-    }else if(currentQuestion < 80){
+    }else if(currentQuestion < 40){
 
         flightName =
         "Flight 4 — Build Your Profile";
 
-    }else{
+    }else if(currentQuestion < 50){
 
         flightName =
-        "Flight 5 — Prepare For Takeoff";
+        "Flight 5 — You have reached your destination!";
 
     }
 
@@ -183,23 +262,18 @@ function selectAnswer(button,index){
     const answer =
     q.answers[index];
 
-    if(answer.scores){
+if(answer.cluster){
 
-        Object.keys(answer.scores)
-        .forEach(career=>{
+    const cluster =
+    answer.cluster.toUpperCase();
 
-            if(!results.careerScores[career]){
+    if(results.clusters[cluster] !== undefined){
 
-                results.careerScores[career] = 0;
-
-            }
-
-            results.careerScores[career] +=
-            answer.scores[career];
-
-        });
+        results.clusters[cluster]++;
 
     }
+
+}
 
     if(answer.learningStyle){
 
@@ -270,7 +344,7 @@ function skipQuestion(){
 function showFlightTransition(){
 
     const flightNumber =
-    Math.floor(currentQuestion / 20) + 1;
+    Math.floor(currentQuestion / 10) + 1;
 
     questionContainer.innerHTML = `
 
@@ -325,33 +399,18 @@ function continueFlight(){
 
 function finishAssessment(){
 
-    const sortedCareers =
-    Object.entries(
-        results.careerScores
-    )
-    .sort((a,b)=>b[1]-a[1]);
+    const sortedClusters =
+Object.entries(results.clusters)
+.sort((a,b)=>b[1]-a[1]);
 
-    const topCareer =
-    sortedCareers[0];
+const strongestCluster =
+sortedClusters[0][0];
 
-    const total =
-    topCareer[1];
+const recommendedCareers =
+careerMap[strongestCluster];
 
-    const matches =
-    sortedCareers.slice(0,5)
-    .map(career=>{
-
-        return {
-
-            career:career[0],
-
-            score:Math.round(
-                (career[1]/total)*100
-            )
-
-        };
-
-    });
+const topCareer =
+recommendedCareers[0];
 
     let mathLevel =
     "Beginner";
@@ -373,25 +432,24 @@ function finishAssessment(){
 
     const assessmentResult = {
 
-        topCareer:
-        topCareer[0],
+    topCareer,
 
-        careerMatches:
-        matches,
+    cluster:
+    strongestCluster,
 
-        learningStyle:
-        results.learningStyle,
+    recommendedCareers,
 
-        mathLevel:
-        mathLevel,
+    learningStyle:
+    results.learningStyle,
 
-        englishLevel:
-        englishLevel,
+    mathLevel,
 
-        universityGoal:
-        results.universityGoal
+    englishLevel,
 
-    };
+    universityGoal:
+    results.universityGoal
+
+};
 
     localStorage.setItem(
         "futurePilotResults",
@@ -400,10 +458,10 @@ function finishAssessment(){
         )
     );
 
-    localStorage.setItem(
-        "selectedCareer",
-        topCareer[0]
-    );
+   localStorage.setItem(
+    "selectedCareer",
+    topCareer
+);
 
     localStorage.setItem(
         "academicLevel",
